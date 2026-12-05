@@ -1,0 +1,12 @@
+{
+  "name": "fingertip-skills",
+  "owner": { "name": "DeadCode Labs" },
+  "metadata": { "description": "Agent skills for Fingertip." },
+  "plugins": [
+    {
+      "name": "fingertip",
+      "source": "./",
+      "description": "Skills for testing iOS and macOS apps with Fingertip: fingertip."
+    }
+  ]
+}

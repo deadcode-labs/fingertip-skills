@@ -1,0 +1,7 @@
+{
+  "name": "fingertip",
+  "description": "Skills for testing iOS and macOS apps with Fingertip: fingertip (connect to a build, walk a flow, verify the screen and close the test with evidence).",
+  "author": { "name": "DeadCode Labs" },
+  "homepage": "https://github.com/deadcode-labs/fingertip-skills",
+  "license": "MIT"
+}
